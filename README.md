@@ -75,4 +75,4 @@ Core Features:
 * Real-Time Analytics
 
 VanLink focuses on child safety, transparency, intelligent transportation management, and premium digital experience standards.
->>>>>>> 99d322f761d40c0f94af4148395140a587f8e25f
+
